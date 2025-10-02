@@ -1,4 +1,4 @@
-// script.js
+
 
 const form = document.getElementById('task-form');
 const input = document.getElementById('task-input');
@@ -12,7 +12,6 @@ function saveTasks() {
   localStorage.setItem('tasks', JSON.stringify(tasks));
 }
 
-// Calculate and update progress bar
 function updateProgress() {
   if (!tasks.length) {
     progressBar.style.width = '0%';
@@ -56,7 +55,7 @@ function renderTasks() {
   });
 }
 
-// Handle new task submissions
+
 form.addEventListener('submit', e => {
   e.preventDefault();
   const text = input.value.trim();
@@ -70,4 +69,5 @@ form.addEventListener('submit', e => {
 
 
 renderTasks();
+
 updateProgress();
